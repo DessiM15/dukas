@@ -16,7 +16,16 @@ const NAV = [
   { href: "/appointment", label: "The Salon", note: "By appointment", image: "/editorial/showroom-1.jpg" },
 ];
 
+/* Always in view on wide screens, so any page is one click from any other. */
+const QUICK = [
+  { href: "/collection/amour", label: "Amour" },
+  { href: "/collection/bridal", label: "Bridal" },
+  { href: "/collection/special-order", label: "Special Order" },
+  { href: "/maison", label: "Maison" },
+];
+
 const MINOR = [
+  { href: "/", label: "Home" },
   { href: "/collection/all", label: "Everything" },
   { href: "/collection/archive", label: "Archive" },
   { href: "/estee-lauder", label: "Estée Lauder × Dukas" },
@@ -62,14 +71,18 @@ export function Header() {
   const checkout = pathname.startsWith("/checkout");
   // Pages that open on a daylight chapter need dark lettering until the header gains its own ground.
   const lightTop = ["/collection/bridal", "/pink-ribbon"].includes(pathname) && atTop && !menuOpen;
+  // Likewise, pages that open on a night chapter need light lettering in the Day into Night mood.
+  const darkTop = ["/maison", "/appointment", "/estee-lauder"].includes(pathname) && atTop;
+  // Only the two homepages let the header step aside; everywhere else it stays put.
+  const home = pathname === "/" || pathname === "/monument";
 
   return (
     <>
       <header
         className={`fixed inset-x-0 top-0 z-40 transition-[transform,background-color] duration-700 ease-lux ${
-          hidden && !menuOpen ? "-translate-y-full" : "translate-y-0"
+          hidden && home && !menuOpen ? "-translate-y-full" : "translate-y-0"
         } ${checkout ? "chapter-paper" : atTop || menuOpen ? "bg-transparent" : "bg-bg/80 backdrop-blur-md"} ${
-          lightTop ? "text-ink" : menuOpen ? "text-[#efe8dd]" : ""
+          lightTop ? "text-ink" : menuOpen || darkTop ? "text-[#efe8dd]" : ""
         }`}
       >
         <div className="grid h-16 grid-cols-[1fr_auto_1fr] items-center px-5 md:h-20 md:px-10">
@@ -91,6 +104,20 @@ export function Header() {
                 </span>
                 <span className="label hidden md:inline">{menuOpen ? "Close" : "Menu"}</span>
               </button>
+            )}
+            {!checkout && !menuOpen && (
+              <nav aria-label="Quick links" className="ml-6 hidden items-center gap-6 xl:flex">
+                {QUICK.map((item) => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    aria-current={pathname === item.href ? "page" : undefined}
+                    className={`label transition-opacity duration-300 hover:opacity-100 ${pathname === item.href ? "opacity-100" : "opacity-60"}`}
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </nav>
             )}
           </div>
 

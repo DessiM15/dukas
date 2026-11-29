@@ -6,6 +6,7 @@ import { useState } from "react";
 import { Logo } from "./Logo";
 
 const LINKS = [
+  { href: "/", label: "Home" },
   { href: "/collection/amour", label: "Amour" },
   { href: "/collection/bridal", label: "Bridal" },
   { href: "/collection/special-order", label: "Special Order" },
@@ -101,6 +102,17 @@ export function Footer() {
       <div className="flex flex-col items-center justify-between gap-2 px-6 py-6 text-center md:flex-row md:px-10">
         <p className="label text-mute">Exclusively made in Hellas · Since 2003</p>
         <p className="label text-mute">Concept redesign · Not the official store</p>
+        <p className="label text-mute">
+          Site by{" "}
+          <a
+            href="https://smartscaleagent.com/portfolio"
+            target="_blank"
+            rel="noopener"
+            className="link-line text-fg"
+          >
+            Smart Scale LLC
+          </a>
+        </p>
       </div>
     </footer>
   );
