@@ -220,7 +220,12 @@ export function ProductView({
               Also from <em>{collection.title}</em>
             </h2>
           </Reveal>
-          <div className="no-scrollbar flex snap-x snap-proximity gap-3 overflow-x-auto px-5 md:gap-5 md:px-10">
+          <div className="grid grid-cols-2 gap-x-3 gap-y-10 px-3 md:hidden">
+            {related.slice(0, 4).map((p) => (
+              <ProductCard key={p.slug} product={p} sizes="50vw" />
+            ))}
+          </div>
+          <div className="no-scrollbar hidden snap-x snap-proximity gap-5 overflow-x-auto px-10 md:flex">
             {related.map((p) => (
               <div key={p.slug} className="w-[62vw] shrink-0 snap-start sm:w-[40vw] lg:w-[23vw]">
                 <ProductCard product={p} sizes="(min-width: 1024px) 23vw, (min-width: 640px) 40vw, 62vw" />

@@ -42,11 +42,12 @@ export function HomeLower() {
           </h2>
         </Reveal>
 
-        <div className="no-scrollbar -mx-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-3 md:mx-0 md:grid md:grid-cols-3 md:gap-4 md:overflow-visible md:px-0">
+        {/* Phone: one wide door, then two side by side. No sideways scrolling. */}
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-4">
           {HOUSES.map((house, i) => (
-            <Reveal key={house.href} delay={i * 0.12} className="w-[80vw] shrink-0 snap-center md:w-auto">
+            <Reveal key={house.href} delay={i * 0.12} className={i === 0 ? "col-span-2 md:col-span-1" : ""}>
               <Link href={house.href} className="group relative block overflow-hidden">
-                <div className={`relative aspect-[3/4] ${i === 1 ? "md:mt-16" : ""}`}>
+                <div className={`relative ${i === 0 ? "aspect-[4/5] md:aspect-[3/4]" : "aspect-[3/4]"} ${i === 1 ? "md:mt-16" : ""}`}>
                   <Image
                     src={house.image}
                     alt=""
@@ -55,9 +56,11 @@ export function HomeLower() {
                     className="object-cover transition-transform duration-[1800ms] ease-lux group-hover:scale-[1.06]"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-6 text-center text-[#f3ede4] md:p-9">
+                  <div className="absolute inset-x-0 bottom-0 p-4 text-center text-[#f3ede4] md:p-9">
                     <p className="label">{house.note}</p>
-                    <p className="display mt-3 text-4xl transition-[font-style] group-hover:italic md:text-5xl lg:text-6xl">
+                    <p
+                      className={`display mt-3 transition-[font-style] group-hover:italic md:text-5xl lg:text-6xl ${i === 0 ? "text-5xl" : "text-[1.7rem]"}`}
+                    >
                       {house.title}
                     </p>
                   </div>
@@ -78,7 +81,19 @@ export function HomeLower() {
           <p className="mt-5 max-w-md text-mute">Choose your size on the photograph. It goes straight to your bag.</p>
         </Reveal>
 
-        <div className="no-scrollbar flex snap-x snap-proximity gap-3 overflow-x-auto px-5 md:gap-5 md:px-10">
+        {/* Phone: a grid of six and one button to the rest. */}
+        <div className="px-3 md:hidden">
+          <div className="grid grid-cols-2 gap-x-3 gap-y-10">
+            {edit.slice(0, 6).map((product) => (
+              <ProductCard key={product.slug} product={product} sizes="50vw" />
+            ))}
+          </div>
+          <Link href="/collection/amour" className="btn btn-ghost mt-10 w-full">
+            View all fourteen
+          </Link>
+        </div>
+
+        <div className="no-scrollbar hidden snap-x snap-proximity gap-5 overflow-x-auto px-10 md:flex">
           {edit.map((product) => (
             <div key={product.slug} className="w-[62vw] shrink-0 snap-start sm:w-[40vw] lg:w-[23vw]">
               <ProductCard product={product} sizes="(min-width: 1024px) 23vw, (min-width: 640px) 40vw, 62vw" />

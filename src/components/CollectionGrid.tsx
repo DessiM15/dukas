@@ -20,8 +20,8 @@ function Chips<T extends string>({
 }) {
   if (options.length < 2) return null;
   return (
-    <div className="flex shrink-0 items-center gap-1" role="group" aria-label={label}>
-      <span className="label mr-2 text-mute">{label}</span>
+    <div className="flex flex-wrap items-center gap-1 md:shrink-0 md:flex-nowrap" role="group" aria-label={label}>
+      <span className="label mr-2 w-14 text-mute md:w-auto">{label}</span>
       {options.map((option) => (
         <button
           key={option}
@@ -59,13 +59,13 @@ export function CollectionGrid({ products, breakImage }: { products: Product[]; 
 
   return (
     <section className="pb-28 md:pb-40" aria-label="Products">
-      <div className="no-scrollbar flex items-center gap-8 overflow-x-auto border-y border-line px-5 py-3 md:px-10">
-        <p className="label shrink-0 tabular-nums">
+      <div className="no-scrollbar flex flex-wrap items-center gap-x-8 gap-y-1 border-y border-line px-5 py-3 md:flex-nowrap md:overflow-x-auto md:px-10">
+        <p className="label w-full shrink-0 py-2 tabular-nums md:w-auto md:py-0">
           {shown.length} {shown.length === 1 ? "style" : "styles"}
         </p>
         <Chips label="Shape" options={types} value={type} onChange={setType} />
         <Chips label="Colour" options={colours} value={colour} onChange={setColour} />
-        <label className="ml-auto flex shrink-0 items-center gap-2">
+        <label className="flex shrink-0 items-center gap-2 md:ml-auto">
           <span className="label text-mute">Order</span>
           <select
             value={sort}
