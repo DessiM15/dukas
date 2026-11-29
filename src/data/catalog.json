@@ -1,0 +1,3770 @@
+[
+ {
+  "slug": "amour-passion-ivoire",
+  "name": "Amour Passion Ivoire",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-passion-ivoire/01.jpg",
+    "w": 1366,
+    "h": 1366
+   },
+   {
+    "src": "/products/amour-passion-ivoire/02.jpg",
+    "w": 1316,
+    "h": 1316
+   },
+   {
+    "src": "/products/amour-passion-ivoire/03.jpg",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "details": [
+   "100% Nappa skin leather",
+   "120mm Leather ‘Covered’ Heel",
+   "25mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "preorder",
+   "note": "Pre-Order, arrival from January 2027"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-decollete-ivoire",
+  "name": "Amour Décolleté Ivoire",
+  "price": 440.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Pumps",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-decollete-ivoire/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-decollete-ivoire/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-decollete-ivoire/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Nappa skin leather",
+   "120mm Leather ‘Covered’ Heel",
+   "25mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": "Inside the package, you will find metallic leather bracelets alongside premium satin ribbons, offering you versatile styling options for a double look.",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-love-ivoire-off-white",
+  "name": "Amour Love Ivoire / Off-White",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-love-ivoire-off-white/01.jpg",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/products/amour-love-ivoire-off-white/02.jpg",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/products/amour-love-ivoire-off-white/03.jpg",
+    "w": 1600,
+    "h": 1600
+   }
+  ],
+  "details": [
+   "100% Calf skin",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas",
+   "Optional: Double Calf skin bracelets or in Light Gold metallic skin."
+  ],
+  "availability": {
+   "kind": "preorder",
+   "note": "Pre-Order, arrival from December 2026"
+  },
+  "fit": "Size Relaxed Fit",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": {
+   "label": "Bracelet",
+   "values": [
+    "Ivoire / Off-White",
+    "Light-Gold"
+   ]
+  },
+  "soldOut": false
+ },
+ {
+  "slug": "amour-ballet-12-ivoire",
+  "name": "Amour Ballet 12 Ivoire",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-ballet-12-ivoire/01.jpg",
+    "w": 1429,
+    "h": 1429
+   },
+   {
+    "src": "/products/amour-ballet-12-ivoire/02.jpg",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/products/amour-ballet-12-ivoire/03.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-ballet-12-ivoire/04.jpg",
+    "w": 1449,
+    "h": 1450
+   }
+  ],
+  "details": [
+   "100% Nappa skin",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas",
+   "Included in the package are satin ribbons for dual use."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": "Size fits large",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-minnie-ivoire-off-white",
+  "name": "Amour Minnie Ivoire / Off-White",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-minnie-ivoire-off-white/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-minnie-ivoire-off-white/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-minnie-ivoire-off-white/03.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-minnie-ivoire-off-white/04.jpg",
+    "w": 1600,
+    "h": 1600
+   }
+  ],
+  "details": [
+   "100% Calf skin",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": "Size Relaxed Fit",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": {
+   "label": "Bracelet",
+   "values": [
+    "Ivoire / Off-White",
+    "Light Gold"
+   ]
+  },
+  "soldOut": false
+ },
+ {
+  "slug": "boudoir-sandals-12-off-white-ivoire",
+  "name": "Amour Boudoir Sandals 12 Ivoire",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/boudoir-sandals-12-off-white-ivoire/01.jpg",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/products/boudoir-sandals-12-off-white-ivoire/02.jpg",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/products/boudoir-sandals-12-off-white-ivoire/03.jpg",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "details": [
+   "100% Nappa skin",
+   "Mesh detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "platinum-sandals-12",
+  "name": "Amour Sandals 12 Platinum",
+  "price": 490.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Metallic",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/platinum-sandals-12/01.jpg",
+    "w": 1006,
+    "h": 1006
+   },
+   {
+    "src": "/products/platinum-sandals-12/02.jpg",
+    "w": 1006,
+    "h": 1006
+   }
+  ],
+  "details": [
+   "100% Nappa skin (Metallic effect)",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": "Size fits large",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-roses-sandals-12-ivoire",
+  "name": "Amour Roses Sandals 12 Ivoire",
+  "price": 490.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-roses-sandals-12-ivoire/01.jpg",
+    "w": 1240,
+    "h": 1240
+   },
+   {
+    "src": "/products/amour-roses-sandals-12-ivoire/02.jpg",
+    "w": 959,
+    "h": 959
+   },
+   {
+    "src": "/products/amour-roses-sandals-12-ivoire/03.jpg",
+    "w": 1557,
+    "h": 1557
+   },
+   {
+    "src": "/products/amour-roses-sandals-12-ivoire/04.jpg",
+    "w": 1569,
+    "h": 1569
+   },
+   {
+    "src": "/products/amour-roses-sandals-12-ivoire/05.jpg",
+    "w": 1161,
+    "h": 1161
+   },
+   {
+    "src": "/products/amour-roses-sandals-12-ivoire/06.jpg",
+    "w": 1540,
+    "h": 1540
+   }
+  ],
+  "details": [
+   "100% Nappa skin",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": "Size fits large",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "bon-bon-sandals-12-off-white-ivoire",
+  "name": "Amour Bon Bon Sandals 12 Ivoire",
+  "price": 490.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/bon-bon-sandals-12-off-white-ivoire/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/bon-bon-sandals-12-off-white-ivoire/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/bon-bon-sandals-12-off-white-ivoire/03.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/bon-bon-sandals-12-off-white-ivoire/04.jpg",
+    "w": 1102,
+    "h": 1101
+   },
+   {
+    "src": "/products/bon-bon-sandals-12-off-white-ivoire/05.jpg",
+    "w": 1400,
+    "h": 1400
+   }
+  ],
+  "details": [
+   "100% Nappa skin",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": "Size fits large",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "ruffle-ivoire-off-white",
+  "name": "Ruffle Ivoire / Off White",
+  "price": 440.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/ruffle-ivoire-off-white/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ruffle-ivoire-off-white/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ruffle-ivoire-off-white/03.jpg",
+    "w": 886,
+    "h": 886
+   },
+   {
+    "src": "/products/ruffle-ivoire-off-white/04.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "details": [
+   "100% Nappa extra soft skin",
+   "120mm Nappa extra soft skin ‘Covered Heel’",
+   "4mm Platform",
+   "DD monogram logo, 24K Gold finish",
+   "Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "ballet-sandals-ivoire",
+  "name": "Ballet Ivoire / Off White",
+  "price": 440.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/ballet-sandals-ivoire/01.jpg",
+    "w": 897,
+    "h": 897
+   },
+   {
+    "src": "/products/ballet-sandals-ivoire/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ballet-sandals-ivoire/03.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ballet-sandals-ivoire/04.jpg",
+    "w": 1300,
+    "h": 1300
+   }
+  ],
+  "details": [
+   "100% Nappa extra soft skin",
+   "120mm Nappa extra soft skin ‘Covered Heel’",
+   "4mm Platform",
+   "DD monogram logo, 24K Gold finish",
+   "Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas",
+   "Included in the package are satin ribbons for dual use."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "35",
+    "inStock": false
+   },
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": false
+   },
+   {
+    "size": "41",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "basic-vintage-diamonds-ivoire",
+  "name": "Diamonds Ivoire",
+  "price": 490.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/basic-vintage-diamonds-ivoire/01.jpg",
+    "w": 1254,
+    "h": 1254
+   }
+  ],
+  "details": [
+   "100% Calf skin",
+   "120mm Patent skin ‘Covered Heel’",
+   "4mm Platform",
+   "Gold finish brass decor",
+   "Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "35",
+    "inStock": false
+   },
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "basic-vintage-love-12-powder",
+  "name": "Love 12 Powder / Nude",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/basic-vintage-love-12-powder/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/basic-vintage-love-12-powder/02.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/basic-vintage-love-12-powder/03.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/basic-vintage-love-12-powder/04.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "details": [
+   "120mm Calf skin ‘Covered Heel’",
+   "4mm Platform",
+   "Gold finish brass decor",
+   "Leather insole and lining",
+   "Leather sole",
+   "100% Calf skin / Patent leather details",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "35",
+    "inStock": false
+   },
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   },
+   {
+    "size": "41",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "ballet-sandals-powder",
+  "name": "Ballet Powder",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "bridal"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/ballet-sandals-powder/01.jpg",
+    "w": 897,
+    "h": 897
+   },
+   {
+    "src": "/products/ballet-sandals-powder/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ballet-sandals-powder/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Nappa extra soft skin",
+   "120mm Nappa extra soft skin ‘Covered Heel’",
+   "4mm Platform",
+   "DD monogram logo, 24K Gold finish",
+   "Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas",
+   "Included in the package are satin ribbons for dual use."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "35",
+    "inStock": false
+   },
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": false
+   },
+   {
+    "size": "41",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-boudoir-sandals-12-powder",
+  "name": "Amour Boudoir Sandals 12 Powder",
+  "price": 490.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-boudoir-sandals-12-powder/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-boudoir-sandals-12-powder/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-boudoir-sandals-12-powder/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Nappa skin, matte finish",
+   "Mesh detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": "Size fits large",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-minnie-powder",
+  "name": "Amour Minnie Powder",
+  "price": 490.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-minnie-powder/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-minnie-powder/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-minnie-powder/03.jpg",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/products/amour-minnie-powder/04.jpg",
+    "w": 1600,
+    "h": 1600
+   }
+  ],
+  "details": [
+   "100% Calf skin",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": "Size Relaxed Fit",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": {
+   "label": "Bracelet",
+   "values": [
+    "Powder",
+    "Light Gold"
+   ]
+  },
+  "soldOut": false
+ },
+ {
+  "slug": "ruffle-slim-ivoire-off-white",
+  "name": "Ruffle Slim Ivoire / Off White",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 10.0,
+  "images": [
+   {
+    "src": "/products/ruffle-slim-ivoire-off-white/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ruffle-slim-ivoire-off-white/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/ruffle-slim-ivoire-off-white/03.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/ruffle-slim-ivoire-off-white/04.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/ruffle-slim-ivoire-off-white/05.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/ruffle-slim-ivoire-off-white/06.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "details": [
+   "100%  Genuine Calf skin",
+   "10cm Calf skin ‘Covered Heel’",
+   "Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": {
+   "label": "Bracelet",
+   "values": [
+    "Metallic Light Gold",
+    "Ivoire/Off-White"
+   ]
+  },
+  "soldOut": false
+ },
+ {
+  "slug": "bon-bon-sandals-9-5-ivoire",
+  "name": "Bon Bon Sandals 9.5 Ivoire",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 9.5,
+  "images": [
+   {
+    "src": "/products/bon-bon-sandals-9-5-ivoire/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/bon-bon-sandals-9-5-ivoire/02.jpg",
+    "w": 1274,
+    "h": 1274
+   },
+   {
+    "src": "/products/bon-bon-sandals-9-5-ivoire/03.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "details": [
+   "100% Nappa skin",
+   "95mm Leather ‘Covered’ Heel",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "drape-slim-ivoire-off-white",
+  "name": "Drape Slim Ivoire / Off White",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "bridal",
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 10.0,
+  "images": [
+   {
+    "src": "/products/drape-slim-ivoire-off-white/01.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/drape-slim-ivoire-off-white/02.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/drape-slim-ivoire-off-white/03.jpg",
+    "w": 1300,
+    "h": 1300
+   },
+   {
+    "src": "/products/drape-slim-ivoire-off-white/04.jpg",
+    "w": 1300,
+    "h": 1300
+   },
+   {
+    "src": "/products/drape-slim-ivoire-off-white/05.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/drape-slim-ivoire-off-white/06.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "details": [
+   "100%  Genuine Calf skin",
+   "10cm Calf skin ‘Covered Heel’",
+   "Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Made to order (Delivery in 6–8 weeks). Please contact us before completing your order."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "35",
+    "inStock": false
+   },
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "inStock": true
+   }
+  ],
+  "option": {
+   "label": "Bracelet",
+   "values": [
+    "Metallic Light Gold",
+    "Ivoire/Off-White"
+   ]
+  },
+  "soldOut": false
+ },
+ {
+  "slug": "amour-sensuelle",
+  "name": "Amour Sensuelle",
+  "price": 435.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-sensuelle/01.jpg",
+    "w": 1512,
+    "h": 1512
+   },
+   {
+    "src": "/products/amour-sensuelle/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-sensuelle/03.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-sensuelle/04.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Suede skin, Lace detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "40mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "preorder",
+   "note": "Pre-Order, arrival from December 2026"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-tuxedo",
+  "name": "Amour Tuxedo",
+  "price": 440.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Sandals",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-tuxedo/01.jpg",
+    "w": 1232,
+    "h": 1231
+   },
+   {
+    "src": "/products/amour-tuxedo/02.jpg",
+    "w": 1086,
+    "h": 1086
+   },
+   {
+    "src": "/products/amour-tuxedo/03.jpg",
+    "w": 1045,
+    "h": 1045
+   },
+   {
+    "src": "/products/amour-tuxedo/04.jpg",
+    "w": 1087,
+    "h": 1087
+   }
+  ],
+  "details": [
+   "100% Suede skin",
+   "Rette detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "45mm Platform",
+   "Signature DD logo, Light Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "preorder",
+   "note": "Pre-Order, arrival from December 2026"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-decollete",
+  "name": "Amour Décolleté",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-decollete/01.jpg",
+    "w": 1544,
+    "h": 1544
+   },
+   {
+    "src": "/products/amour-decollete/02.jpg",
+    "w": 1512,
+    "h": 1512
+   },
+   {
+    "src": "/products/amour-decollete/03.jpg",
+    "w": 1477,
+    "h": 1477
+   },
+   {
+    "src": "/products/amour-decollete/04.jpg",
+    "w": 1512,
+    "h": 1512
+   }
+  ],
+  "details": [
+   "100% Genuine Calf Skin",
+   "Signature DD logo & metallic Heel in a luxurious 24K Gold finish",
+   "120mm Leather-covered heel with a stable 20mm platform",
+   "Padded leather insole and premium leather lining for all-day comfort",
+   "Durable leather sole",
+   "Made in Hellas (Greece)"
+  ],
+  "availability": {
+   "kind": "preorder",
+   "note": "Pre-Order, arrival from December 2026"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-python",
+  "name": "Amour Python",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-python/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-python/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-python/03.jpg",
+    "w": 1408,
+    "h": 1408
+   },
+   {
+    "src": "/products/amour-python/04.jpg",
+    "w": 1408,
+    "h": 1408
+   }
+  ],
+  "details": [
+   "Python skin",
+   "120mm Leather ‘Covered’ Heel",
+   "25mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": "Inside the package, you will find metallic leather bracelets alongside premium 100% Genuine Python skin double straps, offering you versatile styling options for a double look.",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-champagne-24k",
+  "name": "Amour Champagne 24K",
+  "price": 435.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Sandals",
+  "colour": "Metallic",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-champagne-24k/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-champagne-24k/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-champagne-24k/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Patent Calf skin (Mirror effect)",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, Light Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-danser",
+  "name": "Amour Danser",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-danser/01.jpg",
+    "w": 1226,
+    "h": 1226
+   },
+   {
+    "src": "/products/amour-danser/02.jpg",
+    "w": 1186,
+    "h": 1185
+   },
+   {
+    "src": "/products/amour-danser/03.jpg",
+    "w": 1357,
+    "h": 1357
+   },
+   {
+    "src": "/products/amour-danser/04.jpg",
+    "w": 1408,
+    "h": 1408
+   }
+  ],
+  "details": [
+   "100% Genuine Patent skin",
+   "120mm Leather ‘Covered’ Heel",
+   "40mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas",
+   "Included within the packaging are premium black satin ribbons and gold leather straps, designed for versatile styling and dual functionality."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-panthere-boots",
+  "name": "Amour Panthère Boots",
+  "price": 460.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Boots",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-panthere-boots/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-panthere-boots/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-panthere-boots/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Suede skin",
+   "Signature DD logo, Leather covered, 120mm Heel and Extra length Zipper in a Light Gold finish",
+   "Stable 20mm platform",
+   "Padded leather insole and premium leather lining for all-day comfort",
+   "Durable leather sole",
+   "Made in Hellas (Greece)"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "flat-boots-animalier",
+  "name": "Flat Boots Animalier/Tuxedo",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Boots",
+  "colour": "Animalier",
+  "heel": null,
+  "images": [
+   {
+    "src": "/products/flat-boots-animalier/01.jpg",
+    "w": 1408,
+    "h": 1408
+   },
+   {
+    "src": "/products/flat-boots-animalier/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/flat-boots-animalier/03.jpg",
+    "w": 1478,
+    "h": 1478
+   },
+   {
+    "src": "/products/flat-boots-animalier/04.jpg",
+    "w": 1512,
+    "h": 1512
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "Animalier Double Velvet ribbons included in the packaging",
+   "Metallic DD decor",
+   "Features a sleek, metallic gold zipper closure on the inside",
+   "Leather inside & lining",
+   "4cm TPU sole",
+   "Made in Hellas",
+   "Optional add-ons: Extra Ribbons, Additional Double Black Velvet ribbons available with an extra cost",
+   "Socks shown in the photo are for creative purposes only and are not included."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   },
+   {
+    "size": "41",
+    "inStock": true
+   }
+  ],
+  "option": {
+   "label": "Ribbons",
+   "values": [
+    "No Extra ribbons (Animalier only)",
+    "Extra Ribbons (Animalier + Black Velvet)"
+   ]
+  },
+  "soldOut": false
+ },
+ {
+  "slug": "amour-panthere-booties",
+  "name": "Amour Panthère Booties",
+  "price": 440.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Boots",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-panthere-booties/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-panthere-booties/02.jpg",
+    "w": 1472,
+    "h": 1472
+   },
+   {
+    "src": "/products/amour-panthere-booties/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Calf Skin",
+   "Signature DD logo Leather covered",
+   "120mm Heel and Zipper in a 24K Light Gold finish",
+   "Stable 20mm platform",
+   "Padded leather insole and premium leather lining for all-day comfort",
+   "Durable leather sole",
+   "Made in Hellas (Greece)"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-corset-booties",
+  "name": "Amour Corset Booties",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Boots",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-corset-booties/01.jpg",
+    "w": 1011,
+    "h": 1011
+   },
+   {
+    "src": "/products/amour-corset-booties/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-corset-booties/03.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Calf Skin with patent skin detailing",
+   "Signature DD logo in a luxurious 24K Gold finish",
+   "Exquisite double-sided velvet ribbons and a metallic Zipper",
+   "120mm Leather-covered heel with a stable 40mm platform",
+   "Padded leather insole and premium leather lining for all-day comfort",
+   "Durable leather sole",
+   "Made in Hellas (Greece)"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-passion",
+  "name": "Amour Passion",
+  "price": 450.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Sandals",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-passion/01.jpg",
+    "w": 1408,
+    "h": 1408
+   },
+   {
+    "src": "/products/amour-passion/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/amour-passion/03.jpg",
+    "w": 1408,
+    "h": 1408
+   }
+  ],
+  "details": [
+   "100% Calf skin",
+   "Fillet (Mesh) detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "45mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "amour-boudoir-sandals-12-noir",
+  "name": "Amour Boudoir Sandals 12 Noir",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Sandals",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-boudoir-sandals-12-noir/01.jpg",
+    "w": 1408,
+    "h": 1408
+   },
+   {
+    "src": "/products/amour-boudoir-sandals-12-noir/02.jpg",
+    "w": 1408,
+    "h": 1408
+   }
+  ],
+  "details": [
+   "100% Suede skin",
+   "Mesh detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "4mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": true
+ },
+ {
+  "slug": "amour-filet",
+  "name": "Amour Filet",
+  "price": 430.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-filet/01.jpg",
+    "w": 1408,
+    "h": 1408
+   },
+   {
+    "src": "/products/amour-filet/02.jpg",
+    "w": 1408,
+    "h": 1408
+   },
+   {
+    "src": "/products/amour-filet/03.jpg",
+    "w": 1254,
+    "h": 1254
+   },
+   {
+    "src": "/products/amour-filet/04.jpg",
+    "w": 1408,
+    "h": 1408
+   }
+  ],
+  "details": [
+   "100% Suede skin",
+   "Fillet (Mesh) detailing",
+   "120mm Leather ‘Covered’ Heel",
+   "25mm Platform",
+   "Signature DD logo, 24K Gold finish",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": "Inside the package, you will find metallic leather bracelets alongside premium velvet ribbons, offering you versatile styling options for a double look.",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": true
+ },
+ {
+  "slug": "amour-tuxedo-platinum",
+  "name": "Amour Tuxedo Platinum",
+  "price": 435.0,
+  "compareAt": null,
+  "collections": [
+   "amour"
+  ],
+  "type": "Pumps",
+  "colour": "Metallic",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/amour-tuxedo-platinum/01.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Calf skin (Light Gold mirror finish)",
+   "120mm Leather ‘Covered’ Heel",
+   "25mm Platform",
+   "Signature DD logo, Light Gold finish",
+   "Double sided Velvet ribbons",
+   "Padded Leather insole and lining",
+   "Leather sole",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "preorder",
+   "note": "Pre-Order, arrival from mid October 2026"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "basic-kitten-heels-55-noir",
+  "name": "Basic Kitten Heels 5.5 Noir",
+  "price": 190.0,
+  "compareAt": 350.0,
+  "collections": [
+   "archive"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 5.5,
+  "images": [
+   {
+    "src": "/products/basic-kitten-heels-55-noir/01.jpg",
+    "w": 1408,
+    "h": 1408
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "5.5cm Skin covered heel",
+   "Leather sole and lining",
+   "24K Gold finish brass decor",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "38",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": true
+ },
+ {
+  "slug": "silhouette-sandals-ivoire",
+  "name": "Silhouette Sandals Ivoire",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-sandals-ivoire/01.jpg",
+    "w": 1320,
+    "h": 1320
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "12cm ‘Silhouette’ heel, Light gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-ballet-ivoire-off-white",
+  "name": "Silhouette Ballet Ivoire / Off White",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-ballet-ivoire-off-white/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/silhouette-ballet-ivoire-off-white/02.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "12cm ‘Silhouette’ heel, Light gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": "Inside the packaging, both leather straps and satin ribbons are included for style customization.",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-ivoire-2",
+  "name": "Silhouette Ivoire",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Pumps",
+  "colour": "Ivoire",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-ivoire-2/01.jpg",
+    "w": 960,
+    "h": 960
+   },
+   {
+    "src": "/products/silhouette-ivoire-2/02.jpg",
+    "w": 1500,
+    "h": 1500
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "12cm ‘Silhouette’ heel, Light Gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-ballet-ivoire-off-white",
+  "name": "Blush Ballet Ivoire / Off White",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-ballet-ivoire-off-white/01.jpg",
+    "w": 1257,
+    "h": 1257
+   },
+   {
+    "src": "/products/blush-ballet-ivoire-off-white/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/blush-ballet-ivoire-off-white/03.jpg",
+    "w": 1600,
+    "h": 1600
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas",
+   "Inside the packaging, leather barrettes and satin ribbons are included, along with dual usage."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-bow-ivoire",
+  "name": "Blush Bow Ivoire",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-bow-ivoire/01.jpg",
+    "w": 1017,
+    "h": 1024
+   },
+   {
+    "src": "/products/blush-bow-ivoire/02.jpg",
+    "w": 960,
+    "h": 960
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Light-Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 6-8 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-minnie-ivoire-off-white",
+  "name": "Blush Minnie Ivoire / Off White",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-minnie-ivoire-off-white/01.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "14cm ‘Blush’ heel, Light-Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-ballet-powder",
+  "name": "Silhouette Ballet Powder",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-ballet-powder/01.jpg",
+    "w": 1300,
+    "h": 1300
+   },
+   {
+    "src": "/products/silhouette-ballet-powder/02.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "12cm ‘Silhouette’ heel, Rose gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available under special order with delivery in 6-8 weeks"
+  },
+  "fit": "Inside the packaging, both leather straps and satin ribbons are included for style customization.",
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-powder",
+  "name": "Silhouette Powder",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Pumps",
+  "colour": "Powder",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-powder/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/silhouette-powder/02.jpg",
+    "w": 960,
+    "h": 960
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "12cm ‘Silhouette’ heel, Rose Gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-silk",
+  "name": "Silhouette Silk Rose Gold",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Pumps",
+  "colour": "Metallic",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-silk/01.jpg",
+    "w": 1600,
+    "h": 1600
+   },
+   {
+    "src": "/products/silhouette-silk/02.jpg",
+    "w": 1600,
+    "h": 1600
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin, Silk effect",
+   "12cm ‘Silhouette’ heel, Rose-Gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hella"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-ballet-powder",
+  "name": "Blush Ballet Powder",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-ballet-powder/01.jpg",
+    "w": 1249,
+    "h": 1249
+   },
+   {
+    "src": "/products/blush-ballet-powder/02.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/blush-ballet-powder/03.jpg",
+    "w": 1500,
+    "h": 1500
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Rose Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas",
+   "Inside the packaging, leather barrettes and satin ribbons are included, along with dual usage."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-bow-powder",
+  "name": "Blush Bow Powder",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-bow-powder/01.jpg",
+    "w": 1017,
+    "h": 1024
+   },
+   {
+    "src": "/products/blush-bow-powder/02.jpg",
+    "w": 960,
+    "h": 960
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Rose-Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 6-8 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-silk",
+  "name": "Blush Silk",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Metallic",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-silk/01.jpg",
+    "w": 960,
+    "h": 960
+   },
+   {
+    "src": "/products/blush-silk/02.jpg",
+    "w": 1500,
+    "h": 1500
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Rose gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "dd-sandals-white-10",
+  "name": "DD Sandals Off White 10",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Ivoire",
+  "heel": 10.0,
+  "images": [
+   {
+    "src": "/products/dd-sandals-white-10/01.jpg",
+    "w": 1000,
+    "h": 1000
+   },
+   {
+    "src": "/products/dd-sandals-white-10/02.jpg",
+    "w": 1500,
+    "h": 1500
+   }
+  ],
+  "details": [
+   "100mm ‘DD Monogram’ Heel",
+   "Leather insole and lining",
+   "Leather sole",
+   "100% Calfskin"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Special Order with Delivery in 6-8 weeks"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "dd-sandals-nude-10",
+  "name": "DD Sandals Nude 10",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Powder",
+  "heel": 10.0,
+  "images": [
+   {
+    "src": "/products/dd-sandals-nude-10/01.jpg",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "details": [
+   "100mm ‘DD Monogram’ Heel",
+   "Leather insole and lining",
+   "Leather sole",
+   "100% Calfskin"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Special Order with Delivery in 6 weeks"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-silver",
+  "name": "Blush Light Gold",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Metallic",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-silver/01.jpg",
+    "w": 960,
+    "h": 960
+   },
+   {
+    "src": "/products/blush-silver/02.jpg",
+    "w": 960,
+    "h": 960
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Light Gold  plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4-6 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-light-gold",
+  "name": "Silhouette Light Gold",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Pumps",
+  "colour": "Metallic",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-light-gold/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/silhouette-light-gold/02.jpg",
+    "w": 960,
+    "h": 960
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "12cm ‘Silhouette’ heel, Light Gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "lock-my-heart-blush-animalier",
+  "name": "Lock My Heart Blush Animalier",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Animalier",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/lock-my-heart-blush-animalier/01.jpg",
+    "w": 1024,
+    "h": 1024
+   },
+   {
+    "src": "/products/lock-my-heart-blush-animalier/02.jpg",
+    "w": 768,
+    "h": 768
+   }
+  ],
+  "details": [
+   "100% Genuine Patent skin (Tortoiseshell effect)",
+   "14cm ‘Blush’ heel, Light-Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-animalier",
+  "name": "Silhouette Animalier",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Pumps",
+  "colour": "Animalier",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-animalier/01.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Patent skin (Tortoiseshell effect)",
+   "12cm ‘Silhouette’ heel, Rose Gold plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-sandals-black",
+  "name": "Silhouette Sandals Black",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-sandals-black/01.jpg",
+    "w": 1146,
+    "h": 1145
+   }
+  ],
+  "details": [
+   "100% Genuine Calf skin",
+   "12cm ‘Silhouette’ heel, Light-gold color plated",
+   "1.5cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": false
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "blush-ballet-black",
+  "name": "Blush Ballet Black",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Noir",
+  "heel": 14.0,
+  "images": [
+   {
+    "src": "/products/blush-ballet-black/01.jpg",
+    "w": 1300,
+    "h": 1300
+   },
+   {
+    "src": "/products/blush-ballet-black/02.jpg",
+    "w": 1024,
+    "h": 1024
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "14cm ‘Blush’ heel, Light Gold plated",
+   "4cm Internal platform",
+   "Leather sole and lining",
+   "Made in Hellas",
+   "Inside the packaging, leather barrettes and satin ribbons are included, along with dual usage."
+  ],
+  "availability": {
+   "kind": "stock",
+   "note": null
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": false
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": false
+   },
+   {
+    "size": "39",
+    "inStock": false
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "dd-sandals-black-10",
+  "name": "DD Sandals Black 10",
+  "price": 485.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Sandals",
+  "colour": "Noir",
+  "heel": 10.0,
+  "images": [
+   {
+    "src": "/products/dd-sandals-black-10/01.jpg",
+    "w": 1500,
+    "h": 1500
+   },
+   {
+    "src": "/products/dd-sandals-black-10/02.jpg",
+    "w": 1500,
+    "h": 1500
+   },
+   {
+    "src": "/products/dd-sandals-black-10/03.jpg",
+    "w": 1500,
+    "h": 1500
+   },
+   {
+    "src": "/products/dd-sandals-black-10/04.jpg",
+    "w": 1500,
+    "h": 1500
+   }
+  ],
+  "details": [
+   "100mm ‘DD Monogram’ Heel",
+   "Leather insole and lining",
+   "Leather sole",
+   "100% Calfskin"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Special Order with Delivery in 6 weeks"
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": true
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   },
+   {
+    "size": "41",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ },
+ {
+  "slug": "silhouette-prive-black",
+  "name": "Silhouette Privé Black",
+  "price": 585.0,
+  "compareAt": null,
+  "collections": [
+   "special-order"
+  ],
+  "type": "Pumps",
+  "colour": "Noir",
+  "heel": 12.0,
+  "images": [
+   {
+    "src": "/products/silhouette-prive-black/01.jpg",
+    "w": 1500,
+    "h": 1500
+   },
+   {
+    "src": "/products/silhouette-prive-black/02.jpg",
+    "w": 1500,
+    "h": 1500
+   }
+  ],
+  "details": [
+   "100% Genuine Calfskin",
+   "12cm ‘Silhouette’ heel, Light Gold plated",
+   "1.5cm Internal platform",
+   "Mesh detailing & Bow decor",
+   "Leather sole and lining",
+   "Made in Hellas"
+  ],
+  "availability": {
+   "kind": "made",
+   "note": "Available by Special Order with a Delivery time of 4 weeks from order completion."
+  },
+  "fit": null,
+  "sizes": [
+   {
+    "size": "36",
+    "inStock": true
+   },
+   {
+    "size": "37",
+    "inStock": false
+   },
+   {
+    "size": "38",
+    "inStock": true
+   },
+   {
+    "size": "39",
+    "inStock": true
+   },
+   {
+    "size": "40",
+    "inStock": true
+   }
+  ],
+  "option": null,
+  "soldOut": false
+ }
+]

@@ -1,0 +1,239 @@
+@import "tailwindcss";
+
+/* ───────── Tokens ─────────
+   Two moods share one set of variables.
+   noir  : fixed near-black.
+   dusk  : DuskController rewrites --bg / --fg as the page scrolls (ivory → night). */
+:root {
+  --noir: #0c0b0a;
+  --ivory: #f2ece3;
+  --ink: #15120f;
+  --bone: #e7e0d6;
+  --gold: #c9a961;
+  --oxblood: #6b1218;
+
+  --bg: var(--noir);
+  --fg: #efe8dd;
+  --tile: var(--bone);
+}
+
+html[data-mood="dusk"] {
+  --bg: var(--ivory);
+  --fg: var(--ink);
+}
+
+@layer components {
+/* A chapter that is always daylight, whatever the mood (Bridal). */
+.chapter-light {
+  --bg: #f1ddd0;
+  --fg: var(--ink);
+  background: var(--bg);
+  color: var(--fg);
+}
+
+/* Paper surfaces: the bag, checkout and forms are always ivory. */
+.chapter-paper {
+  --bg: var(--ivory);
+  --fg: var(--ink);
+  background: var(--bg);
+  color: var(--fg);
+}
+
+/* A chapter that is always night. */
+.chapter-dark {
+  --bg: var(--noir);
+  --fg: #efe8dd;
+  background: var(--bg);
+  color: var(--fg);
+}
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-gold: var(--gold);
+  --color-oxblood: var(--oxblood);
+  --color-tile: var(--tile);
+  --color-ink: var(--ink);
+  --color-ivory: var(--ivory);
+  --color-mute: color-mix(in srgb, var(--fg) 62%, transparent);
+  --color-line: color-mix(in srgb, var(--fg) 16%, transparent);
+  --font-display: var(--font-bodoni), "Bodoni 72", Didot, serif;
+  --font-sans: var(--font-jost), "Futura", "Helvetica Neue", sans-serif;
+  --ease-lux: cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+}
+
+html.film {
+  scroll-snap-type: y mandatory;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--noir);
+}
+
+:focus-visible {
+  outline: 1px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@layer components {
+/* ───────── Type ───────── */
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  font-optical-sizing: auto;
+}
+
+.label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.link-line {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.35em;
+}
+.link-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+  transform-origin: right;
+  transition: transform 0.6s var(--ease-lux);
+}
+.link-line:hover::after {
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+/* ───────── Controls ───────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0 2rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-weight: 400;
+  background: var(--fg);
+  color: var(--bg);
+  border: 1px solid var(--fg);
+  transition:
+    background 0.4s var(--ease-lux),
+    color 0.4s var(--ease-lux),
+    opacity 0.3s;
+  cursor: pointer;
+}
+.btn:hover:not(:disabled) {
+  background: transparent;
+  color: var(--fg);
+}
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.btn-ghost {
+  background: transparent;
+  color: var(--fg);
+}
+.btn-ghost:hover:not(:disabled) {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.field {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--fg) 28%, transparent);
+  padding: 0.9rem 0;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--fg);
+  border-radius: 0;
+  outline: none;
+  transition: border-color 0.3s;
+}
+.field::placeholder {
+  color: color-mix(in srgb, var(--fg) 45%, transparent);
+}
+.field:focus {
+  border-bottom-color: var(--gold);
+}
+select.field {
+  appearance: none;
+}
+select.field option {
+  color: #15120f;
+  background: #f2ece3;
+}
+
+/* Product tiles: one warm paper tone behind every photograph, so white and
+   grey studio backdrops read as a single set. */
+.tile {
+  background: var(--tile);
+  position: relative;
+  overflow: hidden;
+}
+.tile img {
+  mix-blend-mode: multiply;
+}
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Feather a contained photograph into its backdrop. */
+@utility feather-x {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%, #000 86%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 14%, #000 86%, transparent 100%);
+}
+@utility feather-spot {
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 48%, transparent 100%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 48%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.film {
+    scroll-snap-type: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
